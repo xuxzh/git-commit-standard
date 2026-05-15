@@ -1,0 +1,11 @@
+#!/bin/sh
+
+if command -v npx >/dev/null 2>&1; then
+  npx --no -- commitlint --edit "$1"
+  exit $?
+fi
+
+echo "commit-msg hook: npx was not found, skip commitlint validation." >&2
+echo "Install Node.js and @commitlint/cli to enable hard validation." >&2
+exit 0
+

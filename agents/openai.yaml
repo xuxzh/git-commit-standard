@@ -1,0 +1,7 @@
+interface:
+  display_name: "Git Commit Standard"
+  short_description: "Set up AI commit rules."
+  default_prompt: "Use $git-commit-standard to initialize this project with the shared Git commit standard."
+policy:
+  allow_implicit_invocation: true
+
